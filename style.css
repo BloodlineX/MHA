@@ -1,0 +1,557 @@
+@import url('https://fonts.googleapis.com/css2?family=Fugaz+One&family=Playwrite+IN:wght@100..400&display=swap');
+
+:root {
+    --main-bg-color: #351547;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+/* body{
+    background-color: beige;
+} */
+
+footer {
+    height: 10vh;
+    background-color: var(--main-bg-color);
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Playwrite IN", cursive;
+    text-decoration: line-through;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: var(--main-bg-color);
+    height: 52px;
+
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+
+
+}
+
+nav ul li a {
+
+    color: white;
+    padding: 8px;
+    text-decoration: none;
+}
+
+li a:hover {
+    color: brown;
+}
+
+header img {
+    height: 38px;
+    width: auto;
+    /* object-fit: contain; */
+    border-radius: 50%;
+    /* border: 1px solid rgb(219, 30, 30); */
+
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+
+}
+
+/* main body code */
+.calc {
+    min-height: calc(100vh - 52px - 10vh);
+}
+
+.search {
+    display: flex;
+    align-items: center;
+
+}
+
+.search input {
+    width: 596px;
+    height: 21px;
+    border-radius: 3px;
+    margin: 6px;
+    padding: 3px 3px;
+
+}
+
+.btn {
+    padding: 2px;
+    background-color: rgb(126, 75, 206);
+    color: rgb(233, 223, 223);
+    border: 2px solid rgb(247, 240, 240);
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.search :hover {
+    color: rgb(1, 1, 1);
+}
+
+.slider img {
+    width: 435px;
+    height: 349.383px;
+    margin: 5px auto auto 544px;
+    border: 2px ridge rgb(13, 158, 13);
+}
+
+.slider p {
+    text-align: center;
+
+    margin: 4px auto auto auto;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+.slider {
+    text-decoration: underline;
+    color: rgb(13, 142, 17);
+    background-color: rgb(9, 9, 9);
+}
+
+
+
+
+.blank {
+    height: 9px;
+}
+.hero1 pre{
+    margin: auto auto auto 10px;
+    color: rgb(3, 228, 56);
+    
+}
+.hero1:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero2:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero3:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero4:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero5:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero6:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero7:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero8:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero9:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero10:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero11:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero12:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero13:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero14:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero15:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero16:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero17:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero18:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero19:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero20:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero21:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.slider img:hover
+    {
+        transform: scale(1.06) translate(-5px);
+        z-index: 10;
+
+}
+.hero{
+    font-size:larger;
+    display: flex;
+    gap: 30px;
+    background-color: #121010;
+  /* margin: 4px 0 0 0; */
+    
+}
+.heronew{
+    background-color: #121010;
+  margin: 4px 0 0 0;
+}
+
+.hero #hero1{
+    height: 284px;
+    margin: auto auto auto 10px;
+    border: 5px solid rgb(17, 199, 105);
+}
+.hero #hero2{
+    height: 284px;
+    width: 208px;
+    margin: auto auto auto 10px;
+    border: 5px solid rgb(246, 154, 5);
+}
+.hero2 pre{
+    margin: auto auto auto 10px;
+    color: rgb(228, 145, 3);
+    
+}
+.hero3 img{
+    height: 290px;
+  width: 219px;
+  margin: auto auto auto -7px;
+    
+    
+}
+.hero3 pre{
+    
+    color: rgb(35, 111, 233);
+    
+}
+.hero4 img{
+    height: 290px;
+    width: 208px;
+    margin: auto auto auto -30px;
+    
+    
+}
+.hero4 pre{
+    
+    color: rgb(216, 41, 158);
+    margin: auto auto auto -20px;
+    
+}
+.hero5 img{
+    height: 290px;
+    width: 208px;
+    margin: auto auto auto 20px;
+    
+    
+}
+.hero5 pre{
+    
+    color: rgb(114, 86, 239);
+    margin: auto auto auto 17px;
+    
+}
+.hero6 img{
+    height: 290px;
+    width: 208px;
+    margin: auto auto auto 20px;
+    
+    
+}
+.hero6 pre{
+    
+    color: rgb(238, 24, 24);
+    margin: auto auto auto 17px;
+    
+}
+.hero7 img{
+    height: 290px;
+    width: 208px;
+    margin: auto auto auto 12px;
+    
+    
+}
+.hero7 pre{
+    
+    color: rgb(207, 199, 205);
+    margin: auto auto auto 17px;
+    
+}
+.hero8 img{
+    height: 290px;
+    width: 208px;
+    margin: auto auto auto 12px;
+    
+    
+}
+.hero8 pre{
+    
+    color: rgb(212, 204, 210);
+    margin: auto auto auto 12px;
+    
+}
+.heronew{
+    font-size:larger;
+    display: flex;
+    gap: 30px;
+     background-color: #121010;
+  margin: 4px 0 0 0;
+}
+.hero9 img{
+    height: 290px;
+    width: 208px;
+    margin: auto auto auto 12px;
+    
+    
+}
+.hero9 pre{
+    
+    color: rgb(223, 224, 216);
+    margin: auto auto auto 12px;
+    
+}
+.hero10 img{
+    height: 290px;
+    width: 208px;
+    margin: auto auto auto 12px;
+    
+    
+}
+.hero10 pre{
+    
+    color: rgb(248, 250, 250);
+    margin: auto auto auto 12px;
+    
+}
+.hero11 img{
+    height: 290px;
+    width: 208px;
+    margin: auto auto auto 12px;
+    
+    
+}
+.hero11  pre{
+    
+    color: rgb(244, 242, 242);
+    margin: auto auto auto 12px;
+    
+}
+.hero12 img{
+    height: 290px;
+    width: 208px;
+    margin: auto auto auto 12px;
+    
+    
+}
+.hero12  pre{
+    
+    color: rgb(254, 254, 251);
+    margin: auto auto auto 12px;
+    
+}
+.new{
+    font-size:larger;
+    display: flex;
+    gap: 30px;
+     background-color: #121010;
+  margin: 4px 0 0 0;
+}
+.hero13 img{
+    height: 290px;
+    width: 208px;
+    margin: auto auto auto 12px;
+    
+    
+}
+.hero13  pre{
+    
+    color: rgb(254, 254, 252);
+    margin: auto auto auto 12px;
+}
+.hero14  img{
+    height: 290px;
+    width: 208px;
+    margin: auto auto auto 12px;
+    
+    
+}
+.hero14  pre{
+    
+    color: rgb(246, 246, 249);
+    margin: auto auto auto 12px;
+}
+.hero15 img{
+    height: 290px;
+    width: 208px;
+    margin: auto auto auto 12px;
+    
+    
+}
+.hero15  pre{
+    
+    color: rgb(255, 254, 254);
+    margin: auto auto auto 12px;
+}
+.hero16 img{
+    height: 290px;
+    width: 208px;
+    margin: auto auto auto 12px;
+    
+    
+}
+.hero16 pre{
+    
+    color: rgb(248, 247, 249);
+    margin: auto auto auto 12px;
+}
+.hero17 img{
+    height: 290px;
+    width: 208px;
+    margin: auto auto auto 12px;
+    
+    
+}
+.hero17 pre{
+    
+    color: rgb(248, 248, 248);
+    margin: auto auto auto 12px;
+}
+.hero18 img{
+    height: 290px;
+    width: 208px;
+    margin: auto auto auto 12px;
+    
+    
+}
+.hero18 pre{
+    
+    color: rgb(253, 252, 251);
+    margin: auto auto auto 12px;
+}
+.old{
+    font-size:larger;
+    display: flex;
+    gap: 30px;
+     background-color: #121010;
+  margin: 4px 0 0 0;
+}
+.hero19 img{
+    height: 290px;
+    width: 208px;
+    margin: auto auto auto 12px;
+    
+    
+}
+.hero19 pre{
+    
+    color: rgb(255, 254, 252);
+    margin: auto auto auto 12px;
+}
+.hero20  img{
+    height: 290px;
+    width: 208px;
+    margin: auto auto auto 12px;
+    
+    
+}
+.hero20  pre{
+    
+    color: rgb(251, 249, 247);
+    margin: auto auto auto 12px;
+}
+.hero21  img{
+    height: 290px;
+    width: 208px;
+    margin: auto auto auto 12px;
+    
+    
+}
+.hero21  pre{
+    
+    color: rgb(251, 249, 247);
+    margin: auto auto auto 12px;
+}
