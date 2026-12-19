@@ -107,7 +107,7 @@ header img {
 .slider img {
     width: 435px;
     height: 349.383px;
-    margin: 5px auto auto 544px;
+    margin: 5px auto auto 333px;
     border: 2px ridge rgb(13, 158, 13);
 }
 
@@ -120,9 +120,30 @@ header img {
 }
 
 .slider {
+
+    
     text-decoration: underline;
     color: rgb(13, 142, 17);
     background-color: rgb(9, 9, 9);
+}
+.start{
+    display: flex;
+    gap: 30px;
+}
+.start p{
+    margin:40px auto auto ;
+    font-size: larger;
+}
+.start h2{
+    margin: 40px auto auto 132px ;
+    font-size: larger;
+    animation:  blink 1.5s infinite;
+    
+}
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
 }
 
 
